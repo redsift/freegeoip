@@ -14,9 +14,22 @@ require (
 	github.com/oschwald/maxminddb-golang v1.4.0
 	github.com/prometheus/client_golang v1.1.0
 	github.com/rs/cors v1.7.0
-	golang.org/x/text v0.3.2
+	golang.org/x/text v0.39.0
+)
+
+require (
+	github.com/beorn7/perks v1.0.1 // indirect
+	github.com/golang/protobuf v1.3.2 // indirect
+	github.com/julienschmidt/httprouter v1.2.0 // indirect
+	github.com/matttproud/golang_protobuf_extensions v1.0.1 // indirect
+	github.com/prometheus/client_model v0.0.0-20190129233127-fd36f4220a90 // indirect
+	github.com/prometheus/common v0.6.0 // indirect
+	github.com/prometheus/procfs v0.0.3 // indirect
+	golang.org/x/crypto v0.53.0 // indirect
+	golang.org/x/net v0.56.0 // indirect
+	golang.org/x/sys v0.46.0 // indirect
 )
 
 replace github.com/fiorix/freegeoip => ./
 
-go 1.13
+go 1.25.0
